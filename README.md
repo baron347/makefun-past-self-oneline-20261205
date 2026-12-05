@@ -27,8 +27,14 @@ hasil byte-identik (SHA-256 `5d93c187d23c9cde3f6ec75c8481f9ed6832031d503ddc0627d
 python3 main.py /output/entry.txt
 ```
 
+## Validation
+
+`main.py` memvalidasi entri sebelum menulis lewat `validate_entry()`: satu
+baris, tidak kosong, UTF-8 valid, maksimal 280 karakter. Entri ini lolos
+semua cek (121 karakter, 24 kata, satu baris) dan output byte-identik
+dengan build awal (SHA-256
+`5d93c187d23c9cde3f6ec75c8481f9ed6832031d503ddc0627d6dabbd1aac183`).
+
 ## Status
 
-Build lokal selesai dan terverifikasi. Belum dibuat repo GitHub, belum push,
-belum kit check/bundle, belum submit — rantai itu dikerjakan parent setelah
-handoff.
+Repo GitHub publik dibuat dan push; kit check/bundle/submit menyusul.
